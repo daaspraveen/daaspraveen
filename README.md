@@ -64,7 +64,7 @@ Let’s connect if you’re working on something creative and challenging!
 ## 📫 Contact Me
 
 📧 **Email:** [dasaripraveenkumar2000@gmail.com](mailto:dasaripraveenkumar2000@gmail.com)  
-🌐 **Portfolio:** [https://praveend.netlify.app](https://praveend.netlify.app)  
+🌐 **Portfolio:** [https://pravitecx.in](https://pravitecx.in)  
 💼 **LinkedIn:** [Praveenkumar-Dasari](https://linkedin.com/in/Praveenkumar-Dasari)  
 💻 **GitHub:** [@daaspraveen](https://github.com/daaspraveen)
 
